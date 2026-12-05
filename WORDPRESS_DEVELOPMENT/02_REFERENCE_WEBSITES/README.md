@@ -1,0 +1,2 @@
+# Reference collection
+Create one subfolder per website, starting with BW Future TV. Add approved screenshots at desktop/tablet/mobile, exported Gutenberg code-editor markup, relevant CSS/JS/PHP, plugin/theme versions and source URL. Document provenance, ownership and permission. Do not store passwords, cookies, tokens or private records. Compare actual editor markup before generating Spectra blocks.
