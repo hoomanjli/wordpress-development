@@ -1,4 +1,0 @@
-.wpdev-expandable { max-inline-size: 65rem; margin-inline: auto; padding: clamp(1rem, 3vw, 2rem); box-sizing: border-box; overflow-wrap: anywhere; }
-.wpdev-expandable details { border: 1px solid currentColor; border-radius: .5rem; padding: 1rem; }
-.wpdev-expandable summary { cursor: pointer; font-weight: 600; }
-.wpdev-expandable summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }

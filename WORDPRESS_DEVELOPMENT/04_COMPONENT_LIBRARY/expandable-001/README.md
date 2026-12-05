@@ -1,2 +1,0 @@
-# Expandable section — draft v0.1.0
-Native details/summary is keyboard operable and works without JS. Paste markup into a Custom HTML block, load scoped CSS through approved site mechanism. Optional JS synchronizes a data attribute for integrations; not required for core functionality. Replace sample content. Preview HTML is a standalone local example, not proof of WordPress compatibility. Test multiple instances and editor/front-end behavior before approval.
